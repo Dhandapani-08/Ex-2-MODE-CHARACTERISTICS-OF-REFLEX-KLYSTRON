@@ -49,6 +49,18 @@ Observation: ( Include your own Table relevant to the Experiment) (Paste your Ta
 Tuning range of 1 ¾ mode is Po = 10(x/20) watts, where x is dB reading in VSWR meter.(Include sample calculations/Display/plot/typical graph)
 By taking the values of repeller voltage we can calculate the the mode number N1 = n + ¾ with V2 = N2 = (n +1) + ¾ with V1 = N1 & N2 are respective modes numbers.
 ETS (Electronic Tuning Sensitivity) = f2 - f1 / V2 – V1 MHz / V
+<img width="545" height="389" alt="image" src="https://github.com/user-attachments/assets/19c0df4e-c486-4d56-b323-457009c97db0" />
+
+## MODEL GRAPH 
+<img width="417" height="522" alt="image" src="https://github.com/user-attachments/assets/137bc786-3ca9-462d-8276-2af9530ca34a" />
+
+## GRAPH
+<img width="504" height="672" alt="image" src="https://github.com/user-attachments/assets/8110cb45-4a8d-4cdf-96c2-2c2140c49e74" />
+<img width="525" height="700" alt="image" src="https://github.com/user-attachments/assets/5c3d14cb-ed56-4461-8465-0805d6c9d356" />
+
+
+
+
 ## PRECAUTIONS:
 
 Check the connections before switching on the kit.
@@ -72,3 +84,4 @@ If the main supply failed in the middle of the experiment, come to 1st condition
 Don’t increase the repeller voltage more than -70V (i.e.) it should be between -70V to 270V.
 
 ## RESULT:
+The mode characteristics of the Reflex Klystron were studied successfully. The variation of output power with repeller voltage was observed, and the different modes of oscillation were identified. The experiment verified the principle of velocity modulation and electron bunching used for microwave generation.
